@@ -1,0 +1,18 @@
+# 📝 Simple To-Do List by Mohammad
+
+tasks = []
+
+print("=== Mohammad's To-Do List ===")
+print("Type 'done' when you finish adding tasks.\n")
+
+while True:
+    task = input("Add a task: ")
+    if task.lower() == 'done':
+        break
+    tasks.append(task)
+
+print("\n✅ Your Tasks for Today:")
+for i, t in enumerate(tasks, start=1):
+    print(f"{i}. {t}")
+
+print("\nGood luck with your day, Mohammad! 💪")
